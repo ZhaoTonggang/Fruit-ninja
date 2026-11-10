@@ -1,6 +1,6 @@
 'use strict';
 // 版本
-const Ver = 1781499679,
+const Ver = 1794338658,
 	cName = 'PWA-',
 	postMess = (type, status) => {
 		setTimeout(async () => {
